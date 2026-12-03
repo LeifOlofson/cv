@@ -1,24 +1,49 @@
-body {
-    margin: 0;
+:root {
+    --background: #444444;
+    --sidebar: #333333;
+    --text: #878787;
+
 }
 
+body {
+    margin: 0;
+    background-color: var(--background);
+}
 
+@font-face {
+    font-family: schoolbell;
+    src: url(Schoolbell/Schoolbell-Regular.ttf);
+}
+
+.container{
+    display: flex;
+    min-height: 100vh;
+}
 
 
 .sidebar {
     display: flex;
     min-height: 100vh;
     flex-direction: column;
-    color: violet;
-    background-color: pink;
+    background-color: var(--sidebar);
     padding: 1rem;
-    width: 300px;
+    width: 250px;
     box-sizing: border-box;
+    flex-shrink: 0;
 }
 
-.text {
-    color: black;
+.textside {
+    color: var(--text);
     padding: 0;
+    flex: 1;
+    font-family: schoolbell;
+}
+
+.textmain{
+    color: var(--text);
+    padding: 2rem;
+    flex: 1;
+    font-family: schoolbell;
 }
 
 
