@@ -20,6 +20,12 @@ body {
     min-height: 100vh;
 }
 
+.img {
+  width: 100%;
+  max-width: none;
+  height: auto;
+  display: block;
+}
 
 .sidebar {
     display: flex;
@@ -43,7 +49,23 @@ body {
     color: var(--text);
     padding: 2rem;
     flex: 1;
+    min-width: 0;
     font-family: schoolbell;
 }
 
 
+
+@media  (max-width: 768px) {
+    .container  {
+        flex-direction: column;
+    }
+
+    .sidebar    {
+        width: 100%;
+        min-height: auto;
+    }
+
+    .textmain   {
+        padding: 1rem;
+    }
+}
